@@ -1,0 +1,17 @@
+{
+  "object_id": "lotso",
+  "primary_image": "primary.jpg",
+  "auxiliary_image": "auxiliary.jpg",
+  "primary_foreground": null,
+  "auxiliary_foreground": null,
+  "camera_pose_available": false,
+  "captured_by_authors": true,
+  "licence": "CC BY 4.0",
+  "paper_usage": "qualitative real-world figure",
+  "notes": "Pink 'Lots-o'-Huggin' Bear' plush from Disney/Pixar Toy Story 3. CHARACTER DESIGN IS COPYRIGHTED (Disney/Pixar). See review flag.",
+  "review_flag": "COPYRIGHTED_CHARACTER_DESIGN \u2014 Disney/Pixar Toy Story 3 'Lotso'. Recommend excluding from CC BY 4.0 public release OR obtaining a non-copyrighted plush of a similar shape.",
+  "primary_sha256_16": "aae8c3692842f980",
+  "auxiliary_sha256_16": "af9c0fa18347730e",
+  "primary_size_bytes": 858857,
+  "auxiliary_size_bytes": 1013676
+}

@@ -1,0 +1,17 @@
+{
+  "object_id": "cocowater",
+  "primary_image": "primary.jpg",
+  "auxiliary_image": "auxiliary.jpg",
+  "primary_foreground": null,
+  "auxiliary_foreground": null,
+  "camera_pose_available": false,
+  "captured_by_authors": true,
+  "licence": "CC BY 4.0",
+  "paper_usage": "qualitative real-world figure",
+  "notes": "Coconut-water beverage bottle. Brand text/logo visible; standard product photo.",
+  "review_flag": "TRADEMARK_LOGO_VISIBLE \u2014 beverage brand text. Same trademark note.",
+  "primary_sha256_16": "ceacc6f942cd2940",
+  "auxiliary_sha256_16": "d16f6083d5bc9764",
+  "primary_size_bytes": 3640316,
+  "auxiliary_size_bytes": 3276236
+}

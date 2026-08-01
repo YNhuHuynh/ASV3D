@@ -1,0 +1,40 @@
+name: asv3d
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip=24.0
+  - pytorch=2.4.0
+  - pytorch-cuda=12.4
+  - torchvision=0.19.0
+  - torchaudio=2.4.0
+  - cudatoolkit=12.4
+  # System libs needed by open3d + rembg
+  - libgl              # opencv/open3d rendering
+  - libglib
+  - libxext
+  - pip:
+      - accelerate==0.30.1
+      - diffusers==0.27.2
+      - transformers==4.41.2
+      - xformers==0.0.27
+      - peft==0.11.1
+      - einops==0.8.0
+      - omegaconf==2.3.0
+      - pytorch-lightning==2.2.5
+      - rembg==2.0.57
+      - trimesh==4.4.3
+      - open3d==0.18.0
+      - lpips==0.1.4
+      - Pillow==10.4.0
+      - opencv-python==4.10.0.84
+      - pyyaml==6.0.1
+      - numpy==1.26.4
+      - scipy==1.14.0
+      - pandas==2.2.2
+      - tqdm==4.66.4
+      - matplotlib==3.9.0
+      - tensorboard==2.17.0

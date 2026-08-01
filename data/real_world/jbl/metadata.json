@@ -1,0 +1,17 @@
+{
+  "object_id": "jbl",
+  "primary_image": "primary.jpg",
+  "auxiliary_image": "auxiliary.jpg",
+  "primary_foreground": null,
+  "auxiliary_foreground": null,
+  "camera_pose_available": false,
+  "captured_by_authors": true,
+  "licence": "CC BY 4.0",
+  "paper_usage": "qualitative real-world figure",
+  "notes": "JBL Go 3 Bluetooth speaker. JBL trademark prominently visible; standard product photo.",
+  "review_flag": "TRADEMARK_LOGO_DOMINANT \u2014 JBL logo is the dominant content. Redistribution under CC BY 4.0 does NOT waive JBL's trademark rights; consider a note in the paper.",
+  "primary_sha256_16": "e1f5740f7a1c1c58",
+  "auxiliary_sha256_16": "92281caeb0bc4473",
+  "primary_size_bytes": 4394582,
+  "auxiliary_size_bytes": 3307191
+}

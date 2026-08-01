@@ -1,0 +1,7 @@
+bin_id,best_mode,best_var,margin_pct,Var_ctrl,Var_auxonly
+0,ctrl,0.0,1.0,0.0,1.0
+1,auxonly,0.0,1.0,1.0,0.0
+2,ctrl,0.0,1.0,0.0,1.0
+3,ctrl,0.0,1.0,0.0,1.0
+4,ctrl,0.0,1.0,0.0,1.0
+5,ctrl,0.0,1.0,0.0,1.0

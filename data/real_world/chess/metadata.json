@@ -1,0 +1,17 @@
+{
+  "object_id": "chess",
+  "primary_image": "primary.png",
+  "auxiliary_image": "auxiliary.png",
+  "primary_foreground": null,
+  "auxiliary_foreground": null,
+  "camera_pose_available": false,
+  "captured_by_authors": true,
+  "licence": "CC BY 4.0",
+  "paper_usage": "qualitative real-world figure",
+  "notes": "Chess pieces (or board). No people; no branding of concern.",
+  "review_flag": null,
+  "primary_sha256_16": "34ad0e6a374a6704",
+  "auxiliary_sha256_16": "39f58e7966de7ed1",
+  "primary_size_bytes": 1538632,
+  "auxiliary_size_bytes": 1318605
+}

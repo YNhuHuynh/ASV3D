@@ -1,0 +1,17 @@
+{
+  "object_id": "baby",
+  "primary_image": "primary.jpg",
+  "auxiliary_image": "auxiliary.jpg",
+  "primary_foreground": null,
+  "auxiliary_foreground": null,
+  "camera_pose_available": false,
+  "captured_by_authors": true,
+  "licence": "CC BY 4.0",
+  "paper_usage": "qualitative real-world figure",
+  "notes": "Yellow bunny plush toy on wooden table. No people; no faces.",
+  "review_flag": null,
+  "primary_sha256_16": "7c41948693510246",
+  "auxiliary_sha256_16": "9e102daa2377ea74",
+  "primary_size_bytes": 1433206,
+  "auxiliary_size_bytes": 1007318
+}

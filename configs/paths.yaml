@@ -1,0 +1,69 @@
+# ============================================================================
+# ASV3D — paths.yaml
+# ----------------------------------------------------------------------------
+# All absolute filesystem paths the pipeline depends on live in this file so
+# scripts stay portable. Every script reads this via `asv3d_paths.load()`
+# (see src/asv3d/utils/paths.py) or via env-var overrides (upper-case name of
+# each key). Relative paths under `asv3d_root` may use `~` for the ASV3D repo.
+#
+# For your machine, either:
+#   - edit this file, OR
+#   - export the corresponding env-var before running any script.
+#
+# Everything default-relative to the ASV3D repo root uses `~` here.
+# ============================================================================
+
+# The ASV3D repository root. Defaults to the parent of this configs/ dir.
+asv3d_root: "~"
+
+# --- Diffusion model & reconstruction dependencies -------------------------
+
+# Wonder3D checkpoint dir (download from HuggingFace flamehaze1115/wonder3d-v1.0).
+# Contains model_index.json, unet/, vae/, image_encoder/, feature_extractor/, scheduler/.
+wonder3d_model_root: "${WONDER3D_MODEL_ROOT:-/path/to/wonder3d-v1.0}"
+
+# Blender 3.3 executable (download from https://download.blender.org/release/Blender3.3/).
+blender_bin: "${BLENDER_BIN:-/path/to/blender-3.3.0-linux-x64/blender}"
+
+# instant-nsr-pl NeuS trainer (bundled under third_party/instant_nsr_pl by default).
+instant_nsr_pl_dir: "~/third_party/instant_nsr_pl"
+
+# --- Datasets --------------------------------------------------------------
+
+# Per-object real-world image root. Each <obj>/ subdir contains at minimum
+#   primary.png       (front reference view)
+#   auxiliary.png     (auxiliary reference view)
+# Also acceptable (used by the legacy configs shipped in configs/):
+#   B_plus_2/front.png                        (== primary.png)
+#   B_plus_1_zero_shot/002.png                (== auxiliary.png)
+# See data/README.md.
+images_root: "${IMAGES_ROOT:-~/data/real_world}"
+
+# Ground-truth mesh root for GSO objects (download from Google Scanned Objects
+# and run scripts/prepare_data.sh to populate the per-object layout).
+# Expected layout: <root>/<obj>/meshes/model.obj
+gso_gt_mesh_root: "${GSO_GT_MESH_ROOT:-/path/to/gso/gso}"
+
+# GSO 16-view novel-view GT renders (produced by the pgr_3d Blender pipeline;
+# see docs/DATASET.md for the exact command).
+# Expected layout: <root>/<obj>/*.png
+gso_gt_nvs_root: "${GSO_GT_NVS_ROOT:-/path/to/gso_nvs}"
+
+# --- Third-party code (bundled) -------------------------------------------
+
+# Written scripts inside third_party/ are self-contained relative to the
+# ASV3D root; no override needed unless you swap in newer upstream code.
+eval_dir:         "~/third_party/eval"          # iou.py, fscore_compute.py
+blender_script:   "~/third_party/blender/blender_script_v2.py"
+pgr3d_evaluator:  "~/third_party/pgr_3d/evaluate_method_v2.py"
+
+# --- Runtime output roots -------------------------------------------------
+
+# Where per-object generated artefacts (checkpoints, meshes, eval CSVs) live.
+runs_root: "${ASV3D_RUNS_ROOT:-~/runs}"
+
+# Where the aggregator writes CSVs / MD.
+results_root: "${ASV3D_RESULTS_ROOT:-~/results}"
+
+# HuggingFace cache for LPadaptation-trainer / CLIP text encoder (populated on first use).
+hf_cache_dir: "${HF_HOME:-~/.cache/huggingface}"

@@ -1,0 +1,17 @@
+{
+  "object_id": "sneaker",
+  "primary_image": "primary.jpg",
+  "auxiliary_image": "auxiliary.jpg",
+  "primary_foreground": null,
+  "auxiliary_foreground": null,
+  "camera_pose_available": false,
+  "captured_by_authors": true,
+  "licence": "CC BY 4.0",
+  "paper_usage": "qualitative real-world figure",
+  "notes": "Sneaker. Author to confirm brand visibility.",
+  "review_flag": "BRANDED_PRODUCT \u2014 author to confirm brand visibility.",
+  "primary_sha256_16": "9b9e6db941d7bcd0",
+  "auxiliary_sha256_16": "daa1649e57bf960e",
+  "primary_size_bytes": 1803186,
+  "auxiliary_size_bytes": 1510094
+}

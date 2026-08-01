@@ -1,0 +1,33 @@
+# ASV3D task list — one object per line.
+# Consumed by scripts/slurm_baseline.sh, slurm_optimised_train.sh, and
+# slurm_reconstruct_evaluate.sh. SLURM_ARRAY_TASK_ID N reads line (N+1).
+alarm
+backpack
+bell
+blocks
+chicken
+cream
+elephant
+grandfather
+grandmother
+hat
+leather
+lion
+lunch_bag
+mario
+oil
+school_bus1
+school_bus2
+shoe
+shoe1
+shoe2
+shoe3
+soap
+sofa
+sorter
+sorting_board
+stucking_cups
+teapot
+toaster
+train
+turtle

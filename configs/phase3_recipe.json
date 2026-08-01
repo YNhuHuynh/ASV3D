@@ -1,0 +1,23 @@
+{
+  "method": "Optimised",
+  "loss": {
+    "denoise": { "enabled": true, "weight": 1.0 },
+    "contrastive_hard": {
+      "enabled": true,
+      "weight": 0.2,
+      "temperature": 0.07,
+      "gradient_tail_K": 5,
+      "notes": "InfoNCE with L2-normalised positives from the auxiliary conditioning; negatives = other color views plus 11 persistent fixed random unit vectors."
+    }
+  },
+  "adaptation": {
+    "max_train_steps": 30,
+    "checkpoint_steps": [10, 20, 30],
+    "learning_rate": 2.0e-5,
+    "optimiser": "AdamW",
+    "scheduler": "cosine (warmup 20)",
+    "trainable_modules": ["attn1", "attn2"],
+    "precision": "fp16_mixed",
+    "seed": 42
+  }
+}

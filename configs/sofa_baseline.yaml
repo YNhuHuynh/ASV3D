@@ -1,0 +1,85 @@
+pretrained_model_name_or_path: ${WONDER3D_MODEL_ROOT}
+revision: null
+validation_dataset:
+  root_dir: ${ASV3D_RUNS_ROOT}/sofa/baseline/vis_0
+  num_views: 6
+  bg_color: white
+  img_wh:
+  - 256
+  - 256
+  num_validation_samples: 1000
+  crop_size: 192
+  single_image:
+    front: ${IMAGES_ROOT}/sofa/B_plus_2/front.png
+    extra1: ${IMAGES_ROOT}/sofa/B_plus_1_zero_shot/010.png
+  input_view_pattern:
+  - front
+  - front
+  - front
+  - extra1
+  - front
+  - front
+save_dir: ${ASV3D_RUNS_ROOT}/sofa/baseline/vis
+output_dir: ${ASV3D_RUNS_ROOT}/sofa/baseline
+pred_type: joint
+seed: 42
+validation_batch_size: 1
+train_batch_size: 1
+dataloader_num_workers: 1
+vis_dir_0: vis_zero
+vis_dir: vis
+max_grad_norm: 0.5
+validation_sanity_check: false
+tracker_project_name: mvdiffusion-image-v1
+checkpointing_steps: 10
+validation_steps: 10
+lpips_weight: 0.05
+lpips_front_weight: 0.05
+cycle_loss:
+  enable: false
+  weight: 0.2
+  type: lpips
+  target_bins:
+  - 3
+  ramp:
+    start_pct: 0.1
+    end_pct: 0.6
+contrastive:
+  enable: false
+  weight: 0.05
+  temperature: 0.07
+  ramp:
+    start_pct: 0.1
+    end_pct: 0.6
+logging_dir: logs
+gradient_accumulation_steps: 2
+mixed_precision: fp16
+report_to: tensorboard
+snr_gamma: 5.0
+use_ema: true
+lr_scheduler: cosine
+warmup_steps: 20
+ema_decay: 0.9999
+trainable_modules: null
+local_rank: -1
+learning_rate: 2.0e-05
+max_train_steps: 30
+pipe_kwargs:
+  camera_embedding_type: e_de_da_sincos
+  num_views: 6
+validation_guidance_scales:
+- 2.0
+pipe_validation_kwargs:
+  eta: 1.0
+validation_grid_nrow: 6
+unet_from_pretrained_kwargs:
+  camera_embedding_type: e_de_da_sincos
+  projection_class_embeddings_input_dim: 10
+  num_views: 6
+  sample_size: 32
+  cd_attention_mid: true
+  zero_init_conv_in: false
+  zero_init_camera_projection: false
+num_views: 6
+camera_embedding_type: e_de_da_sincos
+enable_xformers_memory_efficient_attention: true

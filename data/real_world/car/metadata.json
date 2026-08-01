@@ -1,0 +1,17 @@
+{
+  "object_id": "car",
+  "primary_image": "primary.png",
+  "auxiliary_image": "auxiliary.png",
+  "primary_foreground": null,
+  "auxiliary_foreground": null,
+  "camera_pose_available": false,
+  "captured_by_authors": true,
+  "licence": "CC BY 4.0",
+  "paper_usage": "qualitative real-world figure",
+  "notes": "Side profile of a blue BMW 4-Series in front of a shop entrance. No visible license plate (side view). No people. Contains BMW logo/branding. Author to confirm image was captured by the authors themselves (image quality resembles professional stock photography \u2014 see review flag).",
+  "review_flag": "AUTHOR_SOURCE_UNVERIFIED \u2014 image resembles professional stock photography (staged BMW on location, DSLR quality). Confirm the authors captured it, not a stock/Unsplash source.",
+  "primary_sha256_16": "b9d340e4ffab326f",
+  "auxiliary_sha256_16": "42efada59ad106d1",
+  "primary_size_bytes": 5973479,
+  "auxiliary_size_bytes": 4080403
+}

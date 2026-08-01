@@ -1,0 +1,17 @@
+{
+  "object_id": "centaphil",
+  "primary_image": "primary.jpg",
+  "auxiliary_image": "auxiliary.jpg",
+  "primary_foreground": null,
+  "auxiliary_foreground": null,
+  "camera_pose_available": false,
+  "captured_by_authors": true,
+  "licence": "CC BY 4.0",
+  "paper_usage": "qualitative real-world figure",
+  "notes": "Cetaphil (skincare) product bottle. Brand text/logo visible; standard product photo.",
+  "review_flag": "TRADEMARK_LOGO_VISIBLE \u2014 Cetaphil brand text. Same trademark note as JBL.",
+  "primary_sha256_16": "14aec7275af21c1f",
+  "auxiliary_sha256_16": "cd64959815699edb",
+  "primary_size_bytes": 2581818,
+  "auxiliary_size_bytes": 2408626
+}

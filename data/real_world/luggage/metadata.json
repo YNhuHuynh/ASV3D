@@ -1,0 +1,17 @@
+{
+  "object_id": "luggage",
+  "primary_image": "primary.jpg",
+  "auxiliary_image": "auxiliary.jpg",
+  "primary_foreground": null,
+  "auxiliary_foreground": null,
+  "camera_pose_available": false,
+  "captured_by_authors": true,
+  "licence": "CC BY 4.0",
+  "paper_usage": "qualitative real-world figure",
+  "notes": "Rolling luggage. Author to confirm no visible brand logo that carries a trademark issue.",
+  "review_flag": "BRANDED_PRODUCT \u2014 author to confirm brand visibility.",
+  "primary_sha256_16": "5280132e6582e275",
+  "auxiliary_sha256_16": "74eec1e204601cf8",
+  "primary_size_bytes": 2992142,
+  "auxiliary_size_bytes": 3309528
+}

@@ -1,0 +1,61 @@
+Real-world dataset licence — Creative Commons Attribution 4.0 International
+============================================================================
+
+The 10-object real-world image dataset under `data/real_world/` is released
+under the Creative Commons Attribution 4.0 International Licence (CC BY 4.0).
+
+You are free to:
+    Share    — copy and redistribute the material in any medium or format.
+    Adapt    — remix, transform, and build upon the material for any purpose,
+               even commercially.
+
+Under the following terms:
+    Attribution — You must give appropriate credit, provide a link to the
+    licence, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor
+    endorses you or your use.
+
+    No additional restrictions — You may not apply legal terms or
+    technological measures that legally restrict others from doing anything
+    the licence permits.
+
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+Short summary: https://creativecommons.org/licenses/by/4.0/
+
+Attribution string:
+    "ASV3D real-world 10-object dataset (AAAI 2027, anonymous)."
+
+============================================================================
+SCOPE
+============================================================================
+CC BY 4.0 applies **only** to the author-captured real-world images under
+`data/real_world/`. It does NOT apply to:
+
+- The Google Scanned Objects (GSO) ground-truth meshes and novel-view renders
+  — those follow the upstream GSO licence (CC BY 4.0 upstream, obtained
+  separately, see `docs/DATASET.md`).
+- The Wonder3D pretrained checkpoint — MIT licence, obtained separately.
+- Any third-party code under `third_party/` — retains its own upstream
+  licence (see `third_party/README.md`).
+- Any source code in this package — Apache-2.0, see `LICENSE`.
+
+============================================================================
+KNOWN TRADEMARK / COPYRIGHT NOTES (author-flagged, no images silently removed)
+============================================================================
+Per the per-object `metadata.json` `review_flag` field:
+
+- `lotso/*` — the plush pictured is a "Lots-o'-Huggin' Bear" whose character
+  design is a copyrighted work of Disney / Pixar (Toy Story 3). The physical
+  toy is an owned object, but redistributing its likeness under CC BY 4.0
+  does not override Disney/Pixar's IP. Users of this dataset should not
+  reproduce Lotso's likeness commercially.
+- `jbl/*`, `centaphil/*`, `cocowater/*`, `toothpaste/*`, `luggage/*`,
+  `sneaker/*` — visible product logos / trademarks. Redistribution under
+  CC BY 4.0 covers the photograph, not the trademarks themselves.
+- `car/*` — the image is very high production quality (professional-camera
+  DSLR, staged street scene). Author is asked to re-confirm that this image
+  was captured by them (rather than obtained from stock photography); if
+  third-party sourced, its true licence must supersede CC BY 4.0.
+
+No image contains identifiable people, faces, addresses, licence plates,
+personal documents, or private computer screens.
