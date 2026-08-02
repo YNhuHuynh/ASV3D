@@ -1,7 +1,5 @@
 # ASV3D — Adapting Single-View 3D Reconstruction with Extra Imagery
 
-Anonymous AAAI 2027 submission.
-
 ## 1. Overview
 
 ASV3D adapts a pretrained multi-view diffusion model to a single input image
